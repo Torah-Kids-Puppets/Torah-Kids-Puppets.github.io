@@ -1,0 +1,7 @@
+{
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "",
+  "outputDirectory": "sitio",
+  "redirects": [{ "source": "/(.*)", "destination": "https://tkpplus.vercel.app/", "permanent": false }]
+}

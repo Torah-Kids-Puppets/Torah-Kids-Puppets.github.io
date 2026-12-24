@@ -1,16 +1,6 @@
-# 🦁 Torah Kids Puppets
+# Torah Kids Puppets
 
-¡Bienvenidos al repositorio oficial de **Torah Kids Puppets**!
+El sitio ahora vive en [TKP+](https://tkpplus.vercel.app). Este repositorio solo lleva ahí a quien entra por las direcciones anteriores.
 
-Este es un sitio web educativo interactivo diseñado para niños, donde pueden aprender sobre la Torá, las fiestas judías y valores importantes a través de juegos, videos y personajes divertidos como Yosef y Benny.
-
-## 🚀 Tecnologías
-
-Este proyecto está construido con tecnología moderna y rápida:
-- **React**: Para la interfaz interactiva.
-- **TypeScript**: Para un código seguro y robusto.
-- **Tailwind CSS**: Para un diseño hermoso y responsivo.
-- **Vite**: Para un desarrollo y construcción ultrarrápidos.
-
----
-Hecho con ❤️ para la educación judía.
+- Código de TKP+: [tkpplus/app](https://github.com/tkpplus/app)
+- Versión anterior completa: rama `respaldo-2026-12-24` de este repositorio
